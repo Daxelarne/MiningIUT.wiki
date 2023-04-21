@@ -33,7 +33,7 @@ Tu peux récupérer tes niveaux n'importe quand en faisant clique droit avec. En
 # Les commandes
 
 ## Hotel de Vente
-Tu peux vendre tes items avec le `/ah sell <prix> [quantité]` en tenant l'objet dans la main
+Tu peux vendre tes items avec le `/ah sell <prix> [quantité]` en tenant l'objet dans la main. Vous pouvez vendre par défaut 2 items à la fois.
 
 Tu peux ouvrir l'hdv avec le `/hdv` ou `/ah` comme tu préfère
 
@@ -43,3 +43,6 @@ Moi aussi j'adore l'argent, pour le compter tu peux faire `/balance` ou `/money`
 Pour le donner (beurk) c'est `/pay <pseudo> <montant>` (par puuur exemple /pay Daxelarne 1000000), attention, pas le droit au négatif cependant ^^
 
 Pour voir les plus riches c'est `/baltop` ou `/balancetop` pour ceux qui aiment rendre les choses compliqués
+
+## Les homes
+Comment rentrer chez moi facilement ? `/sethome <nomDeMonHome>` là ou je veux enregistrer ma position et `/home <nomDeMonHome>` pour m'y téléporter. Vous avez le droit à 3 homes et le serveur vous en place un par défaut quand vous dormez
