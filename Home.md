@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki de MiningIUT !
+ Bienvenue sur le wiki de MiningIUT !
 
 ## Que fait ce wiki ?
 
