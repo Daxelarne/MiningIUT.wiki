@@ -35,4 +35,11 @@ Tu peux récupérer tes niveaux n'importe quand en faisant clique droit avec. En
 ## Hotel de Vente
 Tu peux vendre tes items avec le `/ah sell <prix> [quantité]` en tenant l'objet dans la main
 
-Tu peux ouvrir l'hdv avec le /hdv ou /ah comme tu préfère
+Tu peux ouvrir l'hdv avec le `/hdv` ou `/ah` comme tu préfère
+
+## Money
+Moi aussi j'adore l'argent, pour le compter tu peux faire `/balance` ou `/money`
+
+Pour le donner (beurk) c'est `/pay <pseudo> <montant>` (par puuur exemple /pay Daxelarne 1000000), attention, pas le droit au négatif cependant ^^
+
+Pour voir les plus riches c'est `/baltop` ou `/balancetop` pour ceux qui aiment rendre les choses compliqués
