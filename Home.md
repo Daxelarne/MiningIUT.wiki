@@ -35,7 +35,7 @@ Tu peux récupérer tes niveaux n'importe quand en faisant clique droit avec. En
 ## Hotel de Vente
 Tu peux vendre tes items avec le `/ah sell <prix> [quantité]` en tenant l'objet dans la main. Vous pouvez vendre par défaut 2 items à la fois.
 
-Tu peux ouvrir l'hdv avec le `/hdv` ou `/ah` comme tu préfère
+Tu peux ouvrir l'hdv avec le `/ah`
 
 ## Money
 Moi aussi j'adore l'argent, pour le compter tu peux faire `/balance` ou `/money`
