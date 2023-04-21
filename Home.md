@@ -1,3 +1,14 @@
 # Bienvenue sur le wiki de MiningIUT !
 
-## Ce wiki à pour but de montrer les crafts possible et les différents items spéciaux
+## Que fait ce wiki ?
+
+Quels sont les crafts ajoutés par le plugin ? Quels sont les items spéciaux et leurs effets ?
+Ce wiki aborde le fonctionnement du plugin avec différentes illustrations.
+
+## Les crafts
+
+WIP
+
+## Les items spéciaux
+
+WIP 
