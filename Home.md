@@ -2,7 +2,7 @@
 
 ## Que fait ce wiki ?
 
-Quels sont les crafts ajoutés par le plugin ? Quels sont les items spéciaux et leurs effets ?
+Quels sont les crafts ajoutés par le plugin ? Quels sont les items spéciaux et leurs effets ? Quelles sont les commandes cachés du serveur ?
 Ce wiki aborde le fonctionnement du plugin avec différentes illustrations.
 
 ## Les crafts
@@ -29,3 +29,10 @@ Elle deviens ceci :
 ![image](https://user-images.githubusercontent.com/46567786/233730665-2e368e0f-94de-4548-9965-c396eac38863.png)
 
 Tu peux récupérer tes niveaux n'importe quand en faisant clique droit avec. En tant que gentil garçon je te rend même la bouteille en verre
+
+# Les commandes
+
+## Hotel de Vente
+Tu peux vendre tes items avec le `/ah sell <prix> [quantité]` en tenant l'objet dans la main
+
+Tu peux ouvrir l'hdv avec le /hdv ou /ah comme tu préfère
