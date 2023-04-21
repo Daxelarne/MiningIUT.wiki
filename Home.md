@@ -11,8 +11,19 @@ Ce wiki aborde le fonctionnement du plugin avec différentes illustrations.
 ![image](https://user-images.githubusercontent.com/46567786/233729830-1181142e-ad06-45a2-bea5-05027fb542ae.png)
 
 ### L'armure de cheval en diamant
-
+![image](https://user-images.githubusercontent.com/46567786/233730311-d1cea3b1-9b5c-4dc0-9159-e0009137e715.png)
 
 ## Les items spéciaux
 
-WIP 
+### Le stockage d'XP
+
+La bouteille vide se craft comme ceci :
+![image](https://user-images.githubusercontent.com/46567786/233730438-90d19b2f-c9b7-4add-9147-24845e483713.png)
+![image](https://user-images.githubusercontent.com/46567786/233730590-d44e5b2a-da6f-4d4f-adf2-a7da979c7cd4.png)
+
+
+Cette bouteille, en faisant clique droit sur une table d'enchant avec, tu peux la remplir (bien sûr, il faut avoir 10 niveaux).
+Elle deviens ceci :
+![image](https://user-images.githubusercontent.com/46567786/233730665-2e368e0f-94de-4548-9965-c396eac38863.png)
+
+Tu peux récupérer tes niveaux n'importe quand en faisant clique droit avec. En tant que gentil garçon je te rend même la bouteille en verre
