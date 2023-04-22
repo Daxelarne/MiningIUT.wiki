@@ -32,7 +32,7 @@ Tu peux récupérer tes niveaux n'importe quand en faisant clique droit avec. En
 
 ### La pioche spawner
 
-Elle se fabrique de la manière suivante :
+Elle se fabrique de la manière suivante : (le livre doit être Silk Touch (Toucher de Soie))
 
 ![image](https://user-images.githubusercontent.com/46567786/233796155-0f57db55-f282-490a-b842-1040aff9f565.png)
 ![image](https://user-images.githubusercontent.com/46567786/233796173-d3afd0b7-09b1-4f56-9a2a-4c228cbe465b.png)
