@@ -38,6 +38,7 @@ Elle se fabrique de la manière suivante : (le livre doit être Silk Touch (Touc
 ![image](https://user-images.githubusercontent.com/46567786/233796173-d3afd0b7-09b1-4f56-9a2a-4c228cbe465b.png)
 
 La pioche peux miner dix spawners, de n'importe quel type. Au dixième spawner elle se détruit et disparait.
+Elle ne peux miner que les spawners et aucune autre block.
 
 # Les commandes
 
