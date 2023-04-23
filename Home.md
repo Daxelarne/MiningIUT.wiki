@@ -54,5 +54,7 @@ Pour le donner (beurk) c'est `/pay <pseudo> <montant>` (par puuur exemple /pay D
 
 Pour voir les plus riches c'est `/baltop` ou `/balancetop` pour ceux qui aiment rendre les choses compliqués
 
+Pour acheter ou vendre des items vous pouvez utiliser le `/shop`
+
 ## Les homes
 Comment rentrer chez moi facilement ? `/sethome <nomDeMonHome>` là ou je veux enregistrer ma position et `/home <nomDeMonHome>` pour m'y téléporter. Vous avez le droit à 3 homes et le serveur vous en place un par défaut quand vous dormez
