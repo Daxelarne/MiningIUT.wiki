@@ -58,3 +58,7 @@ Pour acheter ou vendre des items vous pouvez utiliser le `/shop`
 
 ## Les homes
 Comment rentrer chez moi facilement ? `/sethome <nomDeMonHome>` là ou je veux enregistrer ma position et `/home <nomDeMonHome>` pour m'y téléporter. Vous avez le droit à 3 homes et le serveur vous en place un par défaut quand vous dormez
+
+## L'end
+Bah, je veux des elytra mais la plateforme de tp ne marche pas. Comment faire ?
+Et bien il faut poser des blocks, pour éviter que les gens speed-run le serveur, allez chercher des elytras est long et fastidieux.
