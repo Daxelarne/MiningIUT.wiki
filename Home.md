@@ -40,6 +40,16 @@ Elle se fabrique de la manière suivante : (le livre doit être Silk Touch (Touc
 La pioche peux miner dix spawners, de n'importe quel type. Au dixième spawner elle se détruit et disparait.
 Elle ne peux miner que les spawners et aucune autre block.
 
+### L'épée à spawner
+
+L'épée à spawner ce craft comme ceci :
+
+![image](https://user-images.githubusercontent.com/46567786/234102496-810c52e9-989a-41e1-bf62-e79e62bba85d.png)
+![image](https://user-images.githubusercontent.com/46567786/234102561-ab443def-4e11-496d-8c6a-dcec8378950b.png)
+
+Avec 2 livres silktouch et un souffle de dragon.
+La pioche vous indique le nombre de chaque mob tué. Elle drop le spawner au sol lors du 200ème mob tué. Le compteur s'arrête pour ce mob.
+
 # Les commandes
 
 ## Hotel de Vente
