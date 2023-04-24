@@ -50,6 +50,10 @@ L'épée à spawner ce craft comme ceci :
 Avec 2 livres silktouch et un souffle de dragon.
 La pioche vous indique le nombre de chaque mob tué. Elle drop le spawner au sol lors du 200ème mob tué. Le compteur s'arrête pour ce mob.
 
+Une fois les 3 compteurs verrouillé elle deviens une épée en or Sharpness 5 et Unbreaking 10.
+
+Vous pouvez l'utiliser sur les mob qui ne sont pas concerné par les drop de spawners
+
 # Les commandes
 
 ## Hotel de Vente
